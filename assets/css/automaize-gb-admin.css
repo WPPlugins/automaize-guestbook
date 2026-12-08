@@ -1,0 +1,35 @@
+/*
+ * Automaize Guestbook and Testimonials Admin Styles
+ *
+ * Only enqueued on the plugin's own admin pages, and every selector is scoped
+ * to .automaize-gb-wrap so WordPress' own interface is never restyled.
+ */
+
+/* Entry editor: content column + sidebar */
+.automaize-gb-wrap #post-body.columns-2 {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.automaize-gb-wrap #post-body-content {
+    flex-grow: 1;
+    margin-right: 20px;
+}
+
+.automaize-gb-wrap #postbox-container-1 {
+    width: 280px;
+}
+
+@media screen and (max-width: 850px) {
+    .automaize-gb-wrap #post-body.columns-2 {
+        flex-wrap: wrap;
+    }
+
+    .automaize-gb-wrap #post-body-content {
+        margin-right: 0;
+    }
+
+    .automaize-gb-wrap #postbox-container-1 {
+        width: 100%;
+    }
+}
